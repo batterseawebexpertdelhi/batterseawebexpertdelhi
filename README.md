@@ -1,16 +1,23 @@
-## Hi there 👋
+# Battersea Web Expert – SEO & Digital Marketing
 
-<!--
-**batterseawebexpertdelhi/batterseawebexpertdelhi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I'm interested in search engine optimisation, digital marketing, website development, and strategies that help businesses improve their online visibility.
 
-Here are some ideas to get you started:
+## Areas of Expertise
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Search Engine Optimisation (SEO)
+- Technical SEO
+- On-Page SEO
+- Local SEO
+- Keyword Research
+- Website Development
+- Digital Marketing
+
+## Website
+
+For information about SEO services, website development, and digital marketing solutions in Delhi, visit:
+
+[Battersea Web Expert](https://www.batterseawebexpert.com/)
+
+## Interests
+
+Exploring SEO strategies, website performance, search visibility, and digital growth.
